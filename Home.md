@@ -33,4 +33,12 @@ WELCOME TO BUILDING MICROSERVICES USING GOLANG (19CB0XH_ONE_CREDIT) !!
 11) /name
 ![image](https://github.com/dhananjayan-aiml/7376212AL109_microservices_using_golang/assets/116576645/9d36142c-7886-4bab-ada6-8a9bf3b6bb07)
 
+12) CREATED A DOCKERFILE TO DOCKERIZE THE CONTAINER FOR OUR APPLICATION
+![image](https://github.com/dhananjayan-aiml/7376212AL109_microservices_using_golang/assets/116576645/4bcd5a3c-1a1f-4abe-9da2-0dff0fd1b2d9)
+
+13) SIZE OF THE IMAGE BEFORE COMPRESSING
+![image](https://github.com/dhananjayan-aiml/7376212AL109_microservices_using_golang/assets/116576645/b31ab8f4-0868-400f-b907-c6ba85ffd513)
+
+14) NEW DOCKERFILE
+<img width="960" alt="image" src="https://github.com/dhananjayan-aiml/7376212AL109_microservices_using_golang/assets/116576645/55d2974e-ae96-4a8a-8f29-097f7a187f08">
 
