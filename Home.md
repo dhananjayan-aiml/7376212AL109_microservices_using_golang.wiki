@@ -6,7 +6,7 @@ Welcome to Building Microservices using Golang (19CB0XH_one_credit)!!
 2) Installed VScode
 ![image](https://github.com/dhananjayan-aiml/7376212AL109_microservices_using_golang/assets/116576645/bb5cf7dd-8923-456a-adab-29b8f8ff562e)
 
-3) Downloaded Golang version 1.22.1
+3) Downloaded Golang version 1.21.1
 ![image](https://github.com/dhananjayan-aiml/7376212AL109_microservices_using_golang/assets/116576645/bf90c403-7a68-4f31-9fc4-70db3cca6e10)
 
 4) Added Go extension in the VScode
