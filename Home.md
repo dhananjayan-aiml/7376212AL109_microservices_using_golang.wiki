@@ -47,5 +47,13 @@ WELCOME TO BUILDING MICROSERVICES USING GOLANG (19CB0XH_ONE_CREDIT) !!
 <img width="960" alt="image" src="https://github.com/dhananjayan-aiml/7376212AL109_microservices_using_golang/assets/116576645/55d2974e-ae96-4a8a-8f29-097f7a187f08">
 
 16) PUSHING DOCKER IMAGE TO THE DOCKER HUB
+---> logged in to docker
+---> tagged the image with my username
+---> push the image
+<img width="960" alt="image" src="https://github.com/dhananjayan-aiml/7376212AL109_microservices_using_golang/assets/116576645/849ae25b-b135-4d66-88a5-102941517657">
+
+17) DOCKER HUB
+<img width="960" alt="image" src="https://github.com/dhananjayan-aiml/7376212AL109_microservices_using_golang/assets/116576645/be5fc61a-7efb-4c00-a61f-d6b7a9dfb539">
+
 
 
