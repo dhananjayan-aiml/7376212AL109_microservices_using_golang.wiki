@@ -1,8 +1,9 @@
-Welcome to the 7376212AL109_microservices_using_golang wiki!
+Welcome to Building Microservices using Golang (19CB0XH_one_credit)!!
 
-1) Created a repo with the name ""
+1) Created a repository with the my roll_number
 2) Installed VScode
-3) Downloaded Golang std version
-4) Added go extension in the vscode
+3) Downloaded Golang version 1.22.1
+4) Added Go extension in the VScode
 5) Downloaded Postman
-![image](https://github.com/dhananjayan-aiml/7376212AL109_microservices_using_golang/assets/116576645/90c6ec4d-1a2a-4142-bd3a-e396128f0b9b)
+6) Downloaded Docker Desktop
+
