@@ -55,5 +55,7 @@ WELCOME TO BUILDING MICROSERVICES USING GOLANG (19CB0XH_ONE_CREDIT) !!
 17) DOCKER HUB
 <img width="960" alt="image" src="https://github.com/dhananjayan-aiml/7376212AL109_microservices_using_golang/assets/116576645/be5fc61a-7efb-4c00-a61f-d6b7a9dfb539">
 
+18) PUSHING THE SOURCE CODE TO GITHUB REPOSITORY
+![image](https://github.com/dhananjayan-aiml/7376212AL109_microservices_using_golang/assets/116576645/420bbe41-295a-4068-ac25-31b20a5cc114)
 
 
