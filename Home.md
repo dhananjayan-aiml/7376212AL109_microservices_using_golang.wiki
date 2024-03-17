@@ -15,7 +15,7 @@ Welcome to Building Microservices using Golang (19CB0XH_one_credit)!!
 5) Downloaded Postman
 ![image](https://github.com/dhananjayan-aiml/7376212AL109_microservices_using_golang/assets/116576645/cec0ae95-e489-49fc-997c-dbe053c597fe)
 
-6) Downloaded Docker Desktop
+6) Downloaded Docker Desktop and signed in via docker hub
 ![image](https://github.com/dhananjayan-aiml/7376212AL109_microservices_using_golang/assets/116576645/bb2f6309-0624-4d4f-a1db-e2b2d766c574)
 
 
